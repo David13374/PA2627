@@ -1,0 +1,5 @@
+Maria Popescu, 20-11-2024, 18:00, 120
+Ion Ionescu, 19-11-2024, 20:30, 90
+Ana Georgescu, 20-11-2024, 12:00, 60
+Alex Marin, 18-11-2024, 21:00, 150
+Elena Dumitru, 20-11-2024, 19:00, 60
