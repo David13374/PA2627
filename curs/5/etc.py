@@ -10,7 +10,7 @@
 # var 2 -> dictionar (x, y): eticheta
 # d = {(1, 2): "primul punct  "}
 
-f = open("file.txt")
+# f = open("file.txt")
 
 # f.read() -> un str cu tot continutul fisierului
 # f.readlines() -> lista de siruri, un element - o linie din fisier
